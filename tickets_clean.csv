@@ -1,0 +1,37 @@
+text,category
+my credit card payment failed but money was deducted,Billing
+notifications are not showing up on the app,Technical
+add a new user to my account as admin,Account
+my account was locked after too many login attempts,Account
+invoice shows the wrong tax amount,Billing
+refund has not reached my bank account yet,Billing
+page shows blank screen after loading,Technical
+report export button does not work in the browser,Technical
+the subscription price on my bill is wrong,Billing
+i was charged twice for my invoice this month,Billing
+server returns error 500 when uploading a file,Technical
+please send me a refund for the duplicate payment,Billing
+change the username on my profile,Account
+api request fails with a timeout error,Technical
+how do i update my billing address on the invoice,Billing
+why was i charged a late fee on my payment,Billing
+upload keeps failing with a network error,Technical
+payment page shows an error when i pay by card,Billing
+"getting a bug when saving the form, the page crashes",Technical
+how do i change the email address on my account,Account
+i want to change my payment method for billing,Billing
+update my profile name and phone number,Account
+the website is very slow and keeps timing out,Technical
+i forgot my password and cannot log in,Account
+discount coupon was not applied to my bill,Billing
+"cannot install the software, installer crashes",Technical
+two factor authentication code is not working for my login,Account
+need a gst invoice for my last bill,Billing
+"please reset my password, my login is locked",Account
+the app crashes when i open the dashboard,Technical
+sync fails and the app shows a server error,Technical
+unable to sign in with my username,Account
+cancel my plan and refund the remaining amount,Billing
+search feature returns an error and is slow,Technical
+"cannot log in, it says my account is disabled",Account
+how do i close my account and remove my data,Account

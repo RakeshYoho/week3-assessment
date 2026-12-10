@@ -1,0 +1,48 @@
+Rows before: 47
+% missing:
+ text        4.3
+category    6.4
+dtype: float64
+Category counts (before):
+ category
+Technical    9
+Billing      8
+Account      8
+account      7
+technical    6
+billing      6
+NaN          3
+Name: count, dtype: int64
+
+Rows: 47 -> 36
+Category counts (after):
+ category
+Billing      13
+Technical    12
+Account      11
+Name: count, dtype: int64
+
+Baseline: accuracy 0.38, macro F1 0.18
+['Account', 'Billing', 'Technical']
+[[0 2 0]
+ [0 3 0]
+ [0 3 0]]
+
+Model: accuracy 0.88, macro F1 0.89
+['Account', 'Billing', 'Technical']
+[[2 0 0]
+ [0 3 0]
+ [0 1 2]]
+
+3 wrong predictions:
+                                             text      real predicted
+       refund has not reached my bank account yet   Billing   Account
+            page shows blank screen after loading Technical   Billing
+report export button does not work in the browser Technical   Billing
+
+Clusters vs real categories:
+category  Account  Billing  Technical
+row_0                                
+0               7       12          6
+1               0        1          6
+2               4        0          0
